@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import reactSvg from "../assets/react.svg";
+import reactSvg from "../assets/hei.jpg";
 import styles from './Sidebar.module.css';
 import pzPng from '../assets/peizheng.png';
 import baiduPng  from '../assets/baidu.png';
@@ -56,10 +56,10 @@ const Sidebar: React.FC<SidebarProps> = ({onSubscribe}) =>{
         <div className={styles.authorInfo}>
           <img
             src={reactSvg}
-            alt="张三"
+            alt="陈斯婷"
             className={styles.avatar}
           />
-          <p>张三，全栈开发工程师，热爱分享技术。拥有5年一线大厂经验，目前专注于前端工程化与性能优化。</p>
+          <p>陈斯婷，全栈开发工程师，热爱分享技术。拥有5年一线大厂经验，目前专注于前端工程化与性能优化。</p>
         </div>
       </section>
 
