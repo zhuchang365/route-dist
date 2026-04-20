@@ -1,3 +1,11 @@
+// 在 GitHub Actions 环境中跳过 sitemap 生成
+if (process.env.GITHUB_ACTIONS === 'true') {
+    console.log('跳过 sitemap 生成 (CI 环境)');
+    process.exit(0);
+}
+
+
+
 import { writeFileSync, existsSync, mkdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
