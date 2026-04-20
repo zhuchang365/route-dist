@@ -56,10 +56,10 @@ const Sidebar: React.FC<SidebarProps> = ({onSubscribe}) =>{
         <div className={styles.authorInfo}>
           <img
             src={reactSvg}
-            alt="陈斯婷"
+            alt="小黑"
             className={styles.avatar}
           />
-          <p>陈斯婷，全栈开发工程师，热爱分享技术。拥有5年一线大厂经验，目前专注于前端工程化与性能优化。</p>
+          <p>小黑，全栈开发工程师，热爱分享技术。拥有5年一线大厂经验，目前专注于前端工程化与性能优化。</p>
         </div>
       </section>
 
